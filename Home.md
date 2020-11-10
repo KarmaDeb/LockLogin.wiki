@@ -1,1 +1,1 @@
-[Click here to go to LockLogin WIKI](https://github.com/KarmaConfigs/page/wiki)
+[Click here to go to LockLogin wiki](https://github.com/KarmaConfigs/page/wiki/LockLogin)
